@@ -1,0 +1,5 @@
+1. Run with tags
+2. Data driven excel/Json
+3. generate reports
+2. run with jenkins
+3. Integrate with CI/CD pipelines 
